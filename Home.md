@@ -1,1 +1,3 @@
-Welcome to the CRNN wiki!
+FAQs:
+1. 
+2. 
