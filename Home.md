@@ -7,3 +7,7 @@ FAQs:
 2. How many experiments are required for the learning of CRNN?
 
    This is a very heuristic question. It is worthy to note that we shall analyze the training of CRNN from both the perspective of fitness and parameter inference. By default, one will pay attention to the fitness by inspecting the loss function. However, the goal of learning CRNN is not only to fit the available data but also to narrow down the model parameter uncertainties. Besides checking the convergence of loss functions, one should also check the convergence of model parameters. There are many potential ways to do it, such as bootstrapping, bayesian inference, bayesian neural networks.
+
+3. What ODE solver I should choose?
+
+Since the learning of neural-ode seems to be currently limited to non-stiff ODE systems, the learning of CRNN is thus also limited to non-stiff systems. For non-stiff systems, the default choice could be Tsist().
