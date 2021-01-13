@@ -10,7 +10,7 @@ FAQs:
 
 3. What ODE solver I should choose?
 
-   Since the learning of neural-ode seems to be currently limited to non-stiff ODE systems, the learning of CRNN is thus also limited to non-stiff systems. For non-stiff systems, the default choice could be Tsist().
+   Since the learning of neural-ode seems to be currently limited to non-stiff ODE systems, the learning of CRNN is thus also limited to non-stiff systems. For non-stiff systems, the default choice could be Tsit5().
 
 4. Can I apply CRNN to very-stiff systems?
 
