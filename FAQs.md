@@ -14,4 +14,4 @@ FAQs:
 
 4. Can I apply CRNN to very-stiff systems?
 
-   Currently, our experience is that the standard approach for learning neural-ode for the stiff systems is very challenging. It applies to either standard neural networks or CRNN. We are actively working on learning CRNN for very stiff systems, and there are some successful demonstrations in some systems. For example, one of the classical strong stiff systems, [Robertson's problem](https://diffeq.sciml.ai/stable/tutorials/advanced_ode_example/#Declaring-Jacobian-Functions). You can reach to us to have early access to the algorithms.
+   Currently, our experience is that the standard approach for learning neural-ode for stiff systems is very challenging. It applies to either standard neural networks or CRNN. We are actively working on learning CRNN for very stiff systems, and there are some successful demonstrations in some systems. For example, one of the classical strong stiff systems, [Robertson's problem](https://diffeq.sciml.ai/stable/tutorials/advanced_ode_example/#Declaring-Jacobian-Functions). You can find the preliminary results on Robertson's problem in this repo.
